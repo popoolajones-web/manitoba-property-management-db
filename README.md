@@ -11,9 +11,6 @@ https://github.com/popoolajones-web/manitoba-property-management-db/blob/main/Pr
 
 [PROPERTY DB QUERY 2026-11-29 111122.png](https://github.com/popoolajones-web/manitoba-property-management-db/blob/693ec2568f544a4fb7e7033325ae36854949583d/Property_Management%20%20Project.png)
 
-https://github.com/popoolajones-web/manitoba-property-management-db/blob/593520653920279fd6d27718445b72c49702b81e/PROPERTY%20DB%20QUERY%202026-11-29%20111122.png
-
-Property_Management  Project.png
 
 ## Project Objectives
 - Manage property information across Manitoba.
