@@ -9,8 +9,8 @@ The database is designed to manage residential and commercial properties across 
 
 https://github.com/popoolajones-web/manitoba-property-management-db/blob/main/Property_Management%20%20Project.png
 
-PROPERTY DB QUERY 2026-11-29 111122.png
 
+(https://github.com/popoolajones-web/manitoba-property-management-db/blob/cd1803c957ff9256befa24e5287ed636a17f9ed3/PROPERTY%20DB%20QUERY%202026-11-29%20111122.png)
 
 ## Project Objectives
 - Manage property information across Manitoba.
