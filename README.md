@@ -7,7 +7,7 @@ This project involves the design and development of a relational Property Manage
 
 The database is designed to manage residential and commercial properties across Manitoba, Canada
 
-Property_Management  Project.png
+[Property_Management  Project.png](https://github.com/popoolajones-web/manitoba-property-management-db/blob/main/PROPERTY%20DB%20QUERY%202026-11-29%20111122.png)
 
 ## Project Objectives
 - Manage property information across Manitoba.
